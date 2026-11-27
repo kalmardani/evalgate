@@ -1,0 +1,5 @@
+node_modules/
+.evalgate/
+runs/
+coverage/
+.DS_Store
