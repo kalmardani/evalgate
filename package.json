@@ -1,0 +1,35 @@
+{
+  "name": "evalgate",
+  "version": "0.1.0",
+  "description": "Automated tests for AI output. Golden datasets, deterministic scorers, a calibrated language model judge, pass@k and pass^k with confidence intervals, and a regression gate that fails the build only when quality drops beyond the noise.",
+  "type": "module",
+  "bin": {
+    "evalgate": "bin/evalgate.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "license": "MIT",
+  "author": "Kalmár Dániel",
+  "repository": "github:kalmardani/evalgate",
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "eval",
+    "llm",
+    "regression",
+    "ci",
+    "llm-as-judge",
+    "mcp"
+  ]
+}

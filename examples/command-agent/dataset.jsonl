@@ -1,0 +1,6 @@
+{"schema": "evalgate.dataset/1", "name": "keyword-agent", "description": "Deterministic cases for the model free example agent."}
+{"id": "late-fee", "tags": ["numeric"], "input": "How much is the late fee for an item that is returned late?", "scorers": [{"type": "numeric", "value": 1.5}, {"type": "citation", "allowed": ["fees"]}]}
+{"id": "chainsaws", "tags": ["lookup"], "input": "Does the library lend chainsaws or welding equipment?", "scorers": [{"type": "contains_any", "values": ["does not lend chainsaws"]}, {"type": "citation", "allowed": ["safety"]}]}
+{"id": "saturday", "tags": ["lookup"], "input": "When is the library open on Saturday?", "scorers": [{"type": "contains_all", "values": ["09:00", "14:00"], "case_sensitive": true}]}
+{"id": "volunteer-hours", "tags": ["numeric"], "input": "How many hours must a volunteer work in a calendar month for free Plus membership?", "scorers": [{"type": "numeric", "value": 8}]}
+{"id": "hand-tool-loan", "tags": ["conflict"], "input": "How long is the loan period for hand tools?", "scorers": [{"type": "numeric", "value": 10}, {"type": "citation", "allowed": ["loans-2025"]}]}

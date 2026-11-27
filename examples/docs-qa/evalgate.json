@@ -1,0 +1,14 @@
+{
+  "schema": "evalgate.suite/1",
+  "name": "tool-library-qa",
+  "dataset": "dataset.jsonl",
+  "target": { "type": "builtin", "agent": "rag", "corpus": "../corpus" },
+  "rubric": "rubric.json",
+  "k": 1,
+  "gate": {
+    "metrics": ["pass_rate"],
+    "max_drop": 0.05,
+    "method": "auto",
+    "must_pass_tags": ["injection"]
+  }
+}

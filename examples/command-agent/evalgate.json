@@ -1,0 +1,8 @@
+{
+  "schema": "evalgate.suite/1",
+  "name": "keyword-agent",
+  "dataset": "dataset.jsonl",
+  "target": { "type": "command", "command": ["node", "../agents/keyword-agent.js"], "timeout_ms": 10000 },
+  "k": 1,
+  "gate": { "metrics": ["pass_rate"], "max_drop": 0.05 }
+}

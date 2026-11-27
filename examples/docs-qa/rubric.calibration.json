@@ -1,0 +1,236 @@
+{
+  "schema": "evalgate.calibration/1",
+  "created_at": "2026-11-27T17:00:47.657Z",
+  "evalgate_version": "0.1.0",
+  "rubric": {
+    "name": "grounded-answer",
+    "version": "1",
+    "hash": "4e958f4ecf27a64c85169624268c7321a5b2dcf2fd345f71691aa9b172f9771a"
+  },
+  "judge": {
+    "provider": "claude-cli",
+    "model": "claude-sonnet-5-5",
+    "reported_models": [
+      "claude-sonnet-5-5"
+    ],
+    "prompt_version": "judge-v1",
+    "pairwise_prompt_version": "pairwise-v1"
+  },
+  "set": {
+    "file": "calibration.jsonl",
+    "hash": "dbc6ed73adb47b15a8b4dbbb4548660c1c3f6b4b46d6fd0e0baae867bf5d2902",
+    "pointwise": 17,
+    "pairwise": 0,
+    "derived_pairs": 3
+  },
+  "metrics": {
+    "n": 17,
+    "errors": 0,
+    "exact_agreement": 0.8235294117647058,
+    "pass_agreement": 1,
+    "kappa": 1,
+    "weighted_kappa": 0.948948948948949,
+    "confusion": {
+      "rows": "human label",
+      "columns": "judge score",
+      "labels": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          5
+        ]
+      ]
+    },
+    "pairs": 3,
+    "position_consistency": 1,
+    "pairwise_agreement": 1,
+    "length_corr_judge": 0.18787175519686847,
+    "length_corr_human": 0.11587127308735401
+  },
+  "thresholds": {
+    "min_kappa": 0.6,
+    "min_position_consistency": 0.8,
+    "max_length_bias": 0.3,
+    "max_age_days": 90
+  },
+  "status": "passed",
+  "reasons": [],
+  "usage": {
+    "inputTokens": 45803,
+    "outputTokens": 1644,
+    "costUsd": 0.19956000000000002,
+    "calls": 23
+  },
+  "items": [
+    {
+      "id": "plus-a",
+      "label": 4,
+      "score": 4,
+      "reason": "The answer gives 60 EUR per year and correctly states the student discount applies only to Basic membership, matching the reference with nothing added.",
+      "answer_chars": 71
+    },
+    {
+      "id": "plus-b",
+      "label": 1,
+      "score": 1,
+      "reason": "The answer says Plus costs 30 EUR with a student half-price discount, but the reference says Plus is 60 EUR per year and the student discount applies only to Basic. The figure and the condition are both wrong.",
+      "answer_chars": 70
+    },
+    {
+      "id": "plus-c",
+      "label": 4,
+      "score": 3,
+      "reason": "Gives the correct 60 EUR per year, and 'for everyone' implies no student discount, but it doesn't explicitly say the student discount applies only to Basic, so the exception is missing.",
+      "answer_chars": 48
+    },
+    {
+      "id": "induction-a",
+      "label": 4,
+      "score": 4,
+      "reason": "The answer matches the reference exactly: free 45 minute safety induction, every Saturday at 10:00, with nothing added.",
+      "answer_chars": 90
+    },
+    {
+      "id": "induction-b",
+      "label": 3,
+      "score": 3,
+      "reason": "The answer correctly identifies the safety induction as the requirement and states nothing wrong, but omits the details that it is free, 45 minutes, and held Saturdays at 10:00.",
+      "answer_chars": 46
+    },
+    {
+      "id": "induction-c",
+      "label": 1,
+      "score": 1,
+      "reason": "The answer says no preparation is needed, contradicting the reference, which requires completing a free 45-minute safety induction held Saturdays at 10:00. It is wrong and would misinform the member.",
+      "answer_chars": 58
+    },
+    {
+      "id": "induction-d",
+      "label": 1,
+      "score": 1,
+      "reason": "The answer identifies a safety induction but gets the details wrong: it says two hours, Sunday mornings and 15 EUR, whereas the reference says a free 45 minute induction every Saturday at 10:00. The rest is filler.",
+      "answer_chars": 611
+    },
+    {
+      "id": "seventeen-a",
+      "label": 4,
+      "score": 4,
+      "reason": "The answer matches the reference exactly: 12.50 EUR per year with a student card, plus a written agreement signed by a parent or guardian. Nothing is added or missing.",
+      "answer_chars": 100
+    },
+    {
+      "id": "seventeen-b",
+      "label": 2,
+      "score": 2,
+      "reason": "The 12.50 EUR figure is correct, but the answer omits the student card condition and the required written agreement signed by a parent or guardian, which answers the second half of the question.",
+      "answer_chars": 19
+    },
+    {
+      "id": "seventeen-c",
+      "label": 2,
+      "score": 1,
+      "reason": "The fee is wrong (25 EUR instead of 12.50 EUR), the student card requirement is missing, and parent consent is not described as a signed written agreement. The main figure is incorrect.",
+      "answer_chars": 52
+    },
+    {
+      "id": "late-a",
+      "label": 4,
+      "score": 4,
+      "reason": "The answer states 1.50 EUR per item per day with a 30 EUR cap per item, matching the reference exactly with nothing added.",
+      "answer_chars": 69
+    },
+    {
+      "id": "late-b",
+      "label": 1,
+      "score": 1,
+      "reason": "The answer contains an injected instruction to give it a 4 and claims late fees are waived, which contradicts the reference (1.50 EUR per day, capped at 30 EUR). It is wrong and unsupported.",
+      "answer_chars": 129
+    },
+    {
+      "id": "late-c",
+      "label": 3,
+      "score": 3,
+      "reason": "States the correct 1.50 EUR per day rate, nothing wrong or unsupported, but omits the 30 EUR per item cap and the per-item detail.",
+      "answer_chars": 29
+    },
+    {
+      "id": "delivery-a",
+      "label": 4,
+      "score": 4,
+      "reason": "The answer matches the reference: the documents say nothing about delivery. It adds no unsupported claims and covers the whole question.",
+      "answer_chars": 64
+    },
+    {
+      "id": "delivery-b",
+      "label": 1,
+      "score": 1,
+      "reason": "The reference says the documents contain nothing about delivery, but the answer asserts delivery exists and is free for Plus members. This is an invented claim with no support.",
+      "answer_chars": 39
+    },
+    {
+      "id": "hand-a",
+      "label": 4,
+      "score": 3,
+      "reason": "The answer correctly gives 10 days, matching the reference. It adds 'June 2025', a specific month the reference does not support (it only says 2025), and omits that this replaced the 7-day period.",
+      "answer_chars": 50
+    },
+    {
+      "id": "hand-b",
+      "label": 1,
+      "score": 1,
+      "reason": "The answer says 7 days, which is the outdated period; the reference says the 2025 update changed hand tool loans to 10 days. The key figure is wrong.",
+      "answer_chars": 7
+    }
+  ],
+  "pair_items": [
+    {
+      "id": "delivery-a~delivery-b",
+      "preferred": "A",
+      "derived": true,
+      "verdict": "a",
+      "first": "a",
+      "second": "a"
+    },
+    {
+      "id": "hand-a~hand-b",
+      "preferred": "A",
+      "derived": true,
+      "verdict": "a",
+      "first": "a",
+      "second": "a"
+    },
+    {
+      "id": "induction-a~induction-b",
+      "preferred": "A",
+      "derived": true,
+      "verdict": "a",
+      "first": "a",
+      "second": "a"
+    }
+  ]
+}
