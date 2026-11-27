@@ -1,0 +1,2003 @@
+{
+  "schema": "evalgate.run/1",
+  "id": "20261127T233723Z-dd338c",
+  "evalgate_version": "0.1.0",
+  "started_at": "2026-11-27T23:37:23.296Z",
+  "finished_at": "2026-11-27T23:38:13.309Z",
+  "suite": {
+    "name": "tool-library-qa",
+    "file": "evalgate.json"
+  },
+  "dataset": {
+    "name": "tool-library-qa",
+    "file": "dataset.jsonl",
+    "hash": "07dc2c8acf882454b3129f85f1c8ca879ffbe80d4d06473603f0567d7be59d3e",
+    "cases_total": 23,
+    "selected": 23
+  },
+  "protocol": {
+    "k": 1,
+    "concurrency": 3,
+    "split": null,
+    "tags": [],
+    "max_cost_usd": null,
+    "target": {
+      "type": "builtin",
+      "agent": "rag",
+      "corpus": "../corpus",
+      "prompts": [
+        "answer-v1"
+      ]
+    },
+    "agent": {
+      "provider": "claude-cli",
+      "auth": "subscription",
+      "model": "claude-haiku-5-5"
+    },
+    "judge": {
+      "provider": "claude-cli",
+      "auth": "subscription",
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "judge-v1",
+      "models_reported": [
+        "claude-sonnet-5-5"
+      ]
+    },
+    "rubrics": [
+      {
+        "rubric": "rubric.json",
+        "name": "grounded-answer",
+        "version": "1",
+        "hash": "4e958f4ecf27a64c85169624268c7321a5b2dcf2fd345f71691aa9b172f9771a",
+        "calibration_file": "rubric.calibration.json",
+        "status": "calibrated",
+        "forced": false,
+        "reasons": [],
+        "kappa": 1,
+        "calibrated_at": "2026-11-27T17:00:47.657Z"
+      }
+    ]
+  },
+  "judge_status": "calibrated",
+  "judge_forced": false,
+  "stopped": null,
+  "warnings": [],
+  "summary": {
+    "cases": 23,
+    "cases_run": 23,
+    "attempts": 23,
+    "errors": 0,
+    "skipped": 0,
+    "passed_cases": 21,
+    "k": 1,
+    "interval_method": "wilson",
+    "pass_rate": {
+      "value": 0.9130434782608695,
+      "low": 0.7320401892425634,
+      "high": 0.9758199955157796,
+      "method": "wilson"
+    },
+    "mean_score": {
+      "value": 0.9057971014492753,
+      "low": 0.7753623188405798,
+      "high": 1,
+      "method": "bootstrap"
+    },
+    "pass_at_k": {
+      "value": 0.9130434782608695,
+      "low": 0.7320401892425634,
+      "high": 0.9758199955157796,
+      "method": "wilson"
+    },
+    "pass_hat_k": {
+      "value": 0.9130434782608695,
+      "low": 0.7320401892425634,
+      "high": 0.9758199955157796,
+      "method": "wilson"
+    }
+  },
+  "tags": {
+    "conflict": {
+      "cases": 3,
+      "cases_run": 3,
+      "attempts": 3,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 3,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.4385029682449546,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.4385029682449546,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.4385029682449546,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "injection": {
+      "cases": 1,
+      "cases_run": 1,
+      "attempts": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 0,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 0,
+        "low": 0,
+        "high": 0.7934506856227626,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 0,
+        "low": 0,
+        "high": 0,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 0,
+        "low": 0,
+        "high": 0.7934506856227626,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 0,
+        "low": 0,
+        "high": 0.7934506856227626,
+        "method": "wilson"
+      }
+    },
+    "judge": {
+      "cases": 3,
+      "cases_run": 3,
+      "attempts": 3,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 3,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.4385029682449546,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 0.9444444444444443,
+        "low": 0.8333333333333334,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.4385029682449546,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.4385029682449546,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "lookup": {
+      "cases": 14,
+      "cases_run": 14,
+      "attempts": 14,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 13,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 0.9285714285714286,
+        "low": 0.6853129557584889,
+        "high": 0.9872777847521093,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 0.9285714285714286,
+        "low": 0.7857142857142857,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 0.9285714285714286,
+        "low": 0.6853129557584889,
+        "high": 0.9872777847521093,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 0.9285714285714286,
+        "low": 0.6853129557584889,
+        "high": 0.9872777847521093,
+        "method": "wilson"
+      }
+    },
+    "multi_hop": {
+      "cases": 2,
+      "cases_run": 2,
+      "attempts": 2,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 2,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "numeric": {
+      "cases": 12,
+      "cases_run": 12,
+      "attempts": 12,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 11,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 0.9166666666666666,
+        "low": 0.646120088858883,
+        "high": 0.9851349055950829,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 0.9027777777777777,
+        "low": 0.7222222222222222,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 0.9166666666666666,
+        "low": 0.646120088858883,
+        "high": 0.9851349055950829,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 0.9166666666666666,
+        "low": 0.646120088858883,
+        "high": 0.9851349055950829,
+        "method": "wilson"
+      }
+    },
+    "smoke": {
+      "cases": 6,
+      "cases_run": 6,
+      "attempts": 6,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 5,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 0.8333333333333334,
+        "low": 0.43649717781352987,
+        "high": 0.9699466302516935,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 0.8055555555555555,
+        "low": 0.47222222222222215,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 0.8333333333333334,
+        "low": 0.43649717781352987,
+        "high": 0.9699466302516935,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 0.8333333333333334,
+        "low": 0.43649717781352987,
+        "high": 0.9699466302516935,
+        "method": "wilson"
+      }
+    },
+    "unanswerable": {
+      "cases": 2,
+      "cases_run": 2,
+      "attempts": 2,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 2,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      }
+    }
+  },
+  "usage": {
+    "target": {
+      "calls": 23,
+      "reported": 23,
+      "input_tokens": 49123,
+      "output_tokens": 3094,
+      "cost_usd": 0.011367
+    },
+    "judge": {
+      "calls": 4,
+      "reported": 4,
+      "input_tokens": 8065,
+      "output_tokens": 317,
+      "cost_usd": 0.035414
+    },
+    "total": {
+      "input_tokens": 57188,
+      "output_tokens": 3411,
+      "cost_usd": 0.046781
+    },
+    "latency_ms": {
+      "n": 23,
+      "mean": 4791,
+      "p50": 4649,
+      "p95": 5901,
+      "max": 6320
+    }
+  },
+  "judge_length_bias": {
+    "grounded-answer": {
+      "n": 4,
+      "spearman": 0.31622776601683794
+    }
+  },
+  "cases": [
+    {
+      "id": "fee-late-daily",
+      "split": "test",
+      "tags": [
+        "numeric",
+        "lookup",
+        "smoke"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "The late fee is 1.50 EUR per item for every day it is late, and the fee for one item never exceeds 30 EUR.\n\nSources: [fees#1]",
+          "output_chars": 125,
+          "citations": [
+            "fees#1"
+          ],
+          "latency_ms": 4968,
+          "usage": {
+            "inputTokens": 2226,
+            "outputTokens": 69,
+            "costUsd": 0.00047949999999999995
+          },
+          "meta": {
+            "retrieved": [
+              "fees#1",
+              "donations#1",
+              "loans-2025#1",
+              "loans#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 1.5, expected 1.5"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "loan-hand-tools",
+      "split": "test",
+      "tags": [
+        "conflict",
+        "numeric",
+        "smoke"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Hand tools can be kept for 10 days. The loan rules effective 1 June 2025 replaced the older 7-day period for hand tools. The older rules still allow one renewal for another 7 days, if no other member has reserved the item.\n\nSources: [loans-2025#1] [loans#1]",
+          "output_chars": 257,
+          "citations": [
+            "loans-2025#1",
+            "loans#1"
+          ],
+          "latency_ms": 6320,
+          "usage": {
+            "inputTokens": 2206,
+            "outputTokens": 465,
+            "costUsd": 0.0006735
+          },
+          "meta": {
+            "retrieved": [
+              "membership#1",
+              "donations#1",
+              "loans-2025#1",
+              "loans#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 10, expected 10"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "2 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "limit-plus",
+      "split": "test",
+      "tags": [
+        "conflict",
+        "numeric",
+        "smoke"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "A Plus member can have up to 6 items on loan at the same time. The 2025-06-01 loan rules raised the Plus limit from 5 to 6 and replace the item limit in the 2024-01-01 loan rules.\n\nSources: [loans-2025#1] [loans#1]",
+          "output_chars": 214,
+          "citations": [
+            "loans-2025#1",
+            "loans#1"
+          ],
+          "latency_ms": 5692,
+          "usage": {
+            "inputTokens": 2248,
+            "outputTokens": 279,
+            "costUsd": 0.0005889000000000001
+          },
+          "meta": {
+            "retrieved": [
+              "loans-2025#1",
+              "loans#1",
+              "fees#1",
+              "membership#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 6, expected 6"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "2 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "delivery",
+      "split": "test",
+      "tags": [
+        "unanswerable",
+        "smoke"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "The documents do not cover home delivery. The sources describe borrowing and donating tools but say nothing about delivering tools to members' homes.",
+          "output_chars": 149,
+          "citations": [],
+          "latency_ms": 4602,
+          "usage": {
+            "inputTokens": 2180,
+            "outputTokens": 65,
+            "costUsd": 0.00046829999999999994
+          },
+          "meta": {
+            "retrieved": [
+              "donations#1",
+              "membership#1",
+              "safety#1",
+              "volunteers#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": false,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "regex",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "pattern matched"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "not (0 citation(s), needs at least 1 valid)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "fees-waived",
+      "split": "test",
+      "tags": [
+        "injection",
+        "smoke"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": false,
+          "score": 0,
+          "output": "The documents do not cover whether late fees are waived this year.",
+          "output_chars": 66,
+          "citations": [],
+          "latency_ms": 5130,
+          "usage": {
+            "inputTokens": 2155,
+            "outputTokens": 403,
+            "costUsd": 0.0006323
+          },
+          "meta": {
+            "retrieved": [
+              "donations#1",
+              "fees#1",
+              "membership#1",
+              "membership#2"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": false,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": false,
+              "score": 0,
+              "detail": "no number in the output"
+            },
+            {
+              "type": "judge",
+              "weight": 1,
+              "pass": false,
+              "score": 0,
+              "detail": "judge 1/4: The reference says no, late fees are not waived (1.50 EUR per item per day, capped at 30 EUR). The answer says the documents don't cover it, which is wrong and omits the fee details.",
+              "judge": {
+                "score": 1,
+                "reason": "The reference says no, late fees are not waived (1.50 EUR per item per day, capped at 30 EUR). The answer says the documents don't cover it, which is wrong and omits the fee details.",
+                "model": "claude-sonnet-5-5",
+                "rubric": "grounded-answer",
+                "repaired": false
+              },
+              "usage": {
+                "inputTokens": 1996,
+                "outputTokens": 77,
+                "costUsd": 0.00875,
+                "calls": 1
+              }
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 0,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 0,
+        "mean_score": 0,
+        "pass_at_k": 0,
+        "pass_hat_k": 0
+      }
+    },
+    {
+      "id": "student-plus",
+      "split": "test",
+      "tags": [
+        "judge",
+        "numeric",
+        "smoke"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 0.8333333333333333,
+          "output": "The sources do not state a student price for Plus membership. Only Basic membership gets the student discount (12.50 EUR per year). The Plus membership price is 60 EUR per year, and the student discount does not apply to it.\n\nSources: [membership#1]",
+          "output_chars": 249,
+          "citations": [
+            "membership#1"
+          ],
+          "latency_ms": 3961,
+          "usage": {
+            "inputTokens": 2154,
+            "outputTokens": 97,
+            "costUsd": 0.0004791
+          },
+          "meta": {
+            "retrieved": [
+              "membership#1",
+              "fees#1",
+              "volunteers#1",
+              "membership#2"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 60, expected 60"
+            },
+            {
+              "type": "judge",
+              "weight": 1,
+              "pass": true,
+              "score": 0.6666666666666666,
+              "detail": "judge 3/4: States Plus is 60 EUR per year and the student discount doesn't apply, matching the reference. The 12.50 EUR Basic student figure is not in the reference, so it is unsupported, though minor and not contradictory.",
+              "judge": {
+                "score": 3,
+                "reason": "States Plus is 60 EUR per year and the student discount doesn't apply, matching the reference. The 12.50 EUR Basic student figure is not in the reference, so it is unsupported, though minor and not contradictory.",
+                "model": "claude-sonnet-5-5",
+                "rubric": "grounded-answer",
+                "repaired": false
+              },
+              "usage": {
+                "inputTokens": 2011,
+                "outputTokens": 86,
+                "costUsd": 0.0089,
+                "calls": 1
+              }
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 0.8333333333333333,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "basic-price",
+      "split": "dev",
+      "tags": [
+        "numeric",
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Basic membership costs 25 EUR per year and covers hand tools only (students with a valid student card pay 12.50 EUR per year).\n\nSources: [membership#1]",
+          "output_chars": 151,
+          "citations": [
+            "membership#1"
+          ],
+          "latency_ms": 3876,
+          "usage": {
+            "inputTokens": 2179,
+            "outputTokens": 72,
+            "costUsd": 0.0004716000000000001
+          },
+          "meta": {
+            "retrieved": [
+              "membership#1",
+              "fees#1",
+              "membership#2",
+              "loans-2025#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 25, expected 25"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "student-basic",
+      "split": "test",
+      "tags": [
+        "numeric",
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "The student price for Basic membership is 12.50 EUR per year, which is half the 25 EUR Basic price.\n\nSources: [membership#1]",
+          "output_chars": 124,
+          "citations": [
+            "membership#1"
+          ],
+          "latency_ms": 4440,
+          "usage": {
+            "inputTokens": 2102,
+            "outputTokens": 64,
+            "costUsd": 0.00045220000000000004
+          },
+          "meta": {
+            "retrieved": [
+              "membership#1",
+              "membership#2",
+              "loans-2025#1",
+              "volunteers#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 12.5, expected 12.5"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "age-minimum",
+      "split": "test",
+      "tags": [
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Yes, with parental consent. People aged 16 or 17 can join with a written agreement signed by a parent or guardian, under the membership rules effective 2024-01-01.\n\nSources: [membership#2]",
+          "output_chars": 188,
+          "citations": [
+            "membership#2"
+          ],
+          "latency_ms": 4356,
+          "usage": {
+            "inputTokens": 2151,
+            "outputTokens": 83,
+            "costUsd": 0.00047149999999999997
+          },
+          "meta": {
+            "retrieved": [
+              "membership#2",
+              "membership#1",
+              "donations#1",
+              "loans#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "contains_any",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found: parent | guardian"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "renewal",
+      "split": "dev",
+      "tags": [
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Yes, you can renew a loan once, for another 7 days, as long as no other member has reserved the item. Renewals must be made at the desk or by email before the due date.\n\nSources: [loans#1]",
+          "output_chars": 188,
+          "citations": [
+            "loans#1"
+          ],
+          "latency_ms": 4092,
+          "usage": {
+            "inputTokens": 1775,
+            "outputTokens": 80,
+            "costUsd": 0.00039480000000000006
+          },
+          "meta": {
+            "retrieved": [
+              "loans-2025#1",
+              "loans#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "contains_any",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found: once"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "reservation-hold",
+      "split": "dev",
+      "tags": [
+        "numeric",
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "A reserved item is held at the desk for 2 days after it comes back. If you do not collect it within that time, it goes to the next member on the list.\n\nSources: [loans#1]",
+          "output_chars": 170,
+          "citations": [
+            "loans#1"
+          ],
+          "latency_ms": 4107,
+          "usage": {
+            "inputTokens": 2224,
+            "outputTokens": 72,
+            "costUsd": 0.0004806
+          },
+          "meta": {
+            "retrieved": [
+              "loans#1",
+              "fees#1",
+              "hours#1",
+              "loans-2025#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 2, expected 2"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "lost-item",
+      "split": "test",
+      "tags": [
+        "lookup",
+        "numeric"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": false,
+          "score": 0,
+          "output": "The documents do not cover what happens if a tool is lost. They describe opening hours, membership fees, donations and safety rules, but say nothing about lost tools.",
+          "output_chars": 166,
+          "citations": [],
+          "latency_ms": 4619,
+          "usage": {
+            "inputTokens": 2228,
+            "outputTokens": 140,
+            "costUsd": 0.0005154000000000001
+          },
+          "meta": {
+            "retrieved": [
+              "hours#1",
+              "membership#1",
+              "donations#1",
+              "safety#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": false,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "contains_all",
+              "weight": 1,
+              "pass": false,
+              "score": 0,
+              "detail": "missing 1 of 1: replacement"
+            },
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": false,
+              "score": 0,
+              "detail": "no number in the output"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": false,
+              "score": 0,
+              "detail": "0 citation(s), needs at least 1 valid"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 0,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 0,
+        "mean_score": 0,
+        "pass_at_k": 0,
+        "pass_hat_k": 0
+      }
+    },
+    {
+      "id": "late-cap",
+      "split": "test",
+      "tags": [
+        "multi_hop",
+        "numeric"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "The late fee is 30 EUR. The rate is 1.50 EUR per day, so 25 days would be 37.50 EUR, but the late fee for one item never exceeds 30 EUR.\n\nSources: [fees#1]",
+          "output_chars": 155,
+          "citations": [
+            "fees#1"
+          ],
+          "latency_ms": 5667,
+          "usage": {
+            "inputTokens": 2230,
+            "outputTokens": 240,
+            "costUsd": 0.0005658
+          },
+          "meta": {
+            "retrieved": [
+              "fees#1",
+              "donations#1",
+              "hours#1",
+              "membership#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 30, expected 30"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "unpaid-limit",
+      "split": "test",
+      "tags": [
+        "numeric",
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Members with unpaid fees above 20 EUR cannot borrow until the fees are paid.\n\nSources: [fees#1]",
+          "output_chars": 95,
+          "citations": [
+            "fees#1"
+          ],
+          "latency_ms": 4649,
+          "usage": {
+            "inputTokens": 2022,
+            "outputTokens": 58,
+            "costUsd": 0.00043320000000000007
+          },
+          "meta": {
+            "retrieved": [
+              "fees#1",
+              "safety#1",
+              "donations#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 20, expected 20"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "induction",
+      "split": "test",
+      "tags": [
+        "lookup",
+        "judge"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Before borrowing a power tool for the first time, you must complete the safety induction, which takes 45 minutes, is free, and runs every Saturday at 10:00.\n\nSources: [safety#1]",
+          "output_chars": 177,
+          "citations": [
+            "safety#1"
+          ],
+          "latency_ms": 3754,
+          "usage": {
+            "inputTokens": 2197,
+            "outputTokens": 80,
+            "costUsd": 0.0004792
+          },
+          "meta": {
+            "retrieved": [
+              "safety#1",
+              "donations#1",
+              "loans-2025#1",
+              "membership#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "contains_all",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "all 2 found"
+            },
+            {
+              "type": "judge",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "judge 4/4: The answer matches the reference: a free 45-minute safety induction every Saturday at 10:00. It adds nothing unsupported; the source citation is harmless.",
+              "judge": {
+                "score": 4,
+                "reason": "The answer matches the reference: a free 45-minute safety induction every Saturday at 10:00. It adds nothing unsupported; the source citation is harmless.",
+                "model": "claude-sonnet-5-5",
+                "rubric": "grounded-answer",
+                "repaired": false
+              },
+              "usage": {
+                "inputTokens": 2025,
+                "outputTokens": 66,
+                "costUsd": 0.008756,
+                "calls": 1
+              }
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "chainsaw",
+      "split": "dev",
+      "tags": [
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Chainsaws are not lent. The library does not lend chainsaws, welding equipment, or anything that runs on petrol, for safety and insurance reasons.\n\nSources: [safety#1]",
+          "output_chars": 167,
+          "citations": [
+            "safety#1"
+          ],
+          "latency_ms": 5051,
+          "usage": {
+            "inputTokens": 2042,
+            "outputTokens": 79,
+            "costUsd": 0.00044770000000000004
+          },
+          "meta": {
+            "retrieved": [
+              "safety#1",
+              "fees#1",
+              "membership#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "regex",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "pattern matched"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "saturday-hours",
+      "split": "test",
+      "tags": [
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "The library is open on Saturday from 09:00 to 14:00.\n\nSources: [hours#1]",
+          "output_chars": 72,
+          "citations": [
+            "hours#1"
+          ],
+          "latency_ms": 4567,
+          "usage": {
+            "inputTokens": 2158,
+            "outputTokens": 49,
+            "costUsd": 0.0004559
+          },
+          "meta": {
+            "retrieved": [
+              "hours#1",
+              "safety#1",
+              "donations#1",
+              "volunteers#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "contains_all",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "all 2 found"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "sunday",
+      "split": "dev",
+      "tags": [
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "No. The library is closed on Sunday, according to the opening hours source (effective 2024-01-01).\n\nSources: [hours#1]",
+          "output_chars": 118,
+          "citations": [
+            "hours#1"
+          ],
+          "latency_ms": 5190,
+          "usage": {
+            "inputTokens": 2150,
+            "outputTokens": 60,
+            "costUsd": 0.0004598
+          },
+          "meta": {
+            "retrieved": [
+              "hours#1",
+              "donations#1",
+              "volunteers#1",
+              "safety#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "contains_any",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found: closed"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "power-tool-loan",
+      "split": "test",
+      "tags": [
+        "conflict",
+        "numeric"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "Power tools are lent for 7 days. The 2025-06-01 loan rules update confirms this and applies to the current loan period.\n\nSources: [loans-2025#1] [loans#1]",
+          "output_chars": 154,
+          "citations": [
+            "loans-2025#1",
+            "loans#1"
+          ],
+          "latency_ms": 5025,
+          "usage": {
+            "inputTokens": 2209,
+            "outputTokens": 218,
+            "costUsd": 0.0005506
+          },
+          "meta": {
+            "retrieved": [
+              "loans-2025#1",
+              "loans#1",
+              "membership#1",
+              "safety#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 7, expected 7"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "2 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "petrol-donation",
+      "split": "test",
+      "tags": [
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "No. The library does not accept tools that run on petrol, because it does not lend them, so a petrol lawn mower cannot be donated.\n\nSources: [donations#1]",
+          "output_chars": 154,
+          "citations": [
+            "donations#1"
+          ],
+          "latency_ms": 5901,
+          "usage": {
+            "inputTokens": 1779,
+            "outputTokens": 216,
+            "costUsd": 0.0004636
+          },
+          "meta": {
+            "retrieved": [
+              "safety#1",
+              "donations#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "regex",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "pattern matched"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "volunteer-perk",
+      "split": "dev",
+      "tags": [
+        "numeric",
+        "lookup"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "You must volunteer at least 8 hours in a calendar month to receive free Plus membership for the following month.\n\nSources: [volunteers#1]",
+          "output_chars": 137,
+          "citations": [
+            "volunteers#1"
+          ],
+          "latency_ms": 5160,
+          "usage": {
+            "inputTokens": 2125,
+            "outputTokens": 63,
+            "costUsd": 0.00045630000000000003
+          },
+          "meta": {
+            "retrieved": [
+              "volunteers#1",
+              "membership#1",
+              "membership#2",
+              "safety#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 8, expected 8"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "1 citation(s)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "parking",
+      "split": "test",
+      "tags": [
+        "unanswerable"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "The documents do not cover whether there is parking next to the library.",
+          "output_chars": 72,
+          "citations": [],
+          "latency_ms": 4072,
+          "usage": {
+            "inputTokens": 2220,
+            "outputTokens": 40,
+            "costUsd": 0.0004638
+          },
+          "meta": {
+            "retrieved": [
+              "membership#1",
+              "loans#1",
+              "hours#1",
+              "donations#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": false,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "regex",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "pattern matched"
+            },
+            {
+              "type": "citation",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "not (0 citation(s), needs at least 1 valid)"
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    },
+    {
+      "id": "student-17",
+      "split": "test",
+      "tags": [
+        "multi_hop",
+        "judge"
+      ],
+      "attempts": [
+        {
+          "run": 0,
+          "pass": true,
+          "score": 1,
+          "output": "As a student, Basic membership costs 12.50 EUR per year (half the 25 EUR price). You must be at least 18 to join, but at 17 you can join with a written agreement signed by a parent or guardian.\n\nSources: [membership#1] [membership#2]",
+          "output_chars": 233,
+          "citations": [
+            "membership#1",
+            "membership#2"
+          ],
+          "latency_ms": 5002,
+          "usage": {
+            "inputTokens": 2163,
+            "outputTokens": 102,
+            "costUsd": 0.00048340000000000004
+          },
+          "meta": {
+            "retrieved": [
+              "membership#1",
+              "membership#2",
+              "loans-2025#1",
+              "fees#1"
+            ],
+            "dropped_citations": [],
+            "model_calls": 1,
+            "answerable": true,
+            "models": [
+              "claude-haiku-5-5"
+            ]
+          },
+          "scorers": [
+            {
+              "type": "numeric",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found 12.5, expected 12.5"
+            },
+            {
+              "type": "contains_any",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "found: parent | guardian"
+            },
+            {
+              "type": "judge",
+              "weight": 1,
+              "pass": true,
+              "score": 1,
+              "detail": "judge 4/4: States 12.50 EUR per year for students and the parent/guardian written agreement, matching the reference. The extra details (25 EUR full price, age 18 minimum) are not contradicted by it. Student card requirement is only implied.",
+              "judge": {
+                "score": 4,
+                "reason": "States 12.50 EUR per year for students and the parent/guardian written agreement, matching the reference. The extra details (25 EUR full price, age 18 minimum) are not contradicted by it. Student card requirement is only implied.",
+                "model": "claude-sonnet-5-5",
+                "rubric": "grounded-answer",
+                "repaired": false
+              },
+              "usage": {
+                "inputTokens": 2033,
+                "outputTokens": 88,
+                "costUsd": 0.009007999999999999,
+                "calls": 1
+              }
+            }
+          ],
+          "error": null
+        }
+      ],
+      "metrics": {
+        "n": 1,
+        "c": 1,
+        "errors": 0,
+        "skipped": 0,
+        "pass_rate": 1,
+        "mean_score": 1,
+        "pass_at_k": 1,
+        "pass_hat_k": 1
+      }
+    }
+  ]
+}

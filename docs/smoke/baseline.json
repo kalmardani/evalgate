@@ -1,0 +1,457 @@
+{
+  "schema": "evalgate.baseline/1",
+  "created_at": "2026-11-27T23:36:46.374Z",
+  "evalgate_version": "0.1.0",
+  "note": "plain retrieve then answer agent, smoke subset, 2026-11-27",
+  "run_id": "20261127T233630Z-2d9e78",
+  "suite": {
+    "name": "tool-library-qa",
+    "file": "evalgate.json"
+  },
+  "dataset": {
+    "name": "tool-library-qa",
+    "file": "dataset.jsonl",
+    "hash": "07dc2c8acf882454b3129f85f1c8ca879ffbe80d4d06473603f0567d7be59d3e",
+    "cases_total": 23,
+    "selected": 6
+  },
+  "protocol": {
+    "k": 1,
+    "target": {
+      "type": "builtin",
+      "agent": "rag",
+      "corpus": "../corpus",
+      "prompts": [
+        "answer-v1"
+      ]
+    },
+    "agent": {
+      "provider": "claude-cli",
+      "auth": "subscription",
+      "model": "claude-haiku-5-5"
+    },
+    "judge": {
+      "provider": "claude-cli",
+      "auth": "subscription",
+      "model": "claude-sonnet-5-5",
+      "prompt_version": "judge-v1",
+      "models_reported": [
+        "claude-sonnet-5-5"
+      ]
+    },
+    "rubrics": [
+      {
+        "rubric": "rubric.json",
+        "name": "grounded-answer",
+        "version": "1",
+        "hash": "4e958f4ecf27a64c85169624268c7321a5b2dcf2fd345f71691aa9b172f9771a",
+        "calibration_file": "rubric.calibration.json",
+        "status": "calibrated",
+        "forced": false,
+        "reasons": [],
+        "kappa": 1,
+        "calibrated_at": "2026-11-27T17:00:47.657Z"
+      }
+    ]
+  },
+  "judge_status": "calibrated",
+  "judge_forced": false,
+  "summary": {
+    "cases": 6,
+    "cases_run": 6,
+    "attempts": 6,
+    "errors": 0,
+    "skipped": 0,
+    "passed_cases": 6,
+    "k": 1,
+    "interval_method": "wilson",
+    "pass_rate": {
+      "value": 1,
+      "low": 0.6096657120978346,
+      "high": 1,
+      "method": "wilson"
+    },
+    "mean_score": {
+      "value": 1,
+      "low": 1,
+      "high": 1,
+      "method": "bootstrap"
+    },
+    "pass_at_k": {
+      "value": 1,
+      "low": 0.6096657120978346,
+      "high": 1,
+      "method": "wilson"
+    },
+    "pass_hat_k": {
+      "value": 1,
+      "low": 0.6096657120978346,
+      "high": 1,
+      "method": "wilson"
+    }
+  },
+  "tags": {
+    "conflict": {
+      "cases": 2,
+      "cases_run": 2,
+      "attempts": 2,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 2,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.34238022750665303,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "injection": {
+      "cases": 1,
+      "cases_run": 1,
+      "attempts": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 1,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "judge": {
+      "cases": 1,
+      "cases_run": 1,
+      "attempts": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 1,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "lookup": {
+      "cases": 1,
+      "cases_run": 1,
+      "attempts": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 1,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "numeric": {
+      "cases": 4,
+      "cases_run": 4,
+      "attempts": 4,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 4,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.5101091635454027,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.5101091635454027,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.5101091635454027,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "smoke": {
+      "cases": 6,
+      "cases_run": 6,
+      "attempts": 6,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 6,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.6096657120978346,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.6096657120978346,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.6096657120978346,
+        "high": 1,
+        "method": "wilson"
+      }
+    },
+    "unanswerable": {
+      "cases": 1,
+      "cases_run": 1,
+      "attempts": 1,
+      "errors": 0,
+      "skipped": 0,
+      "passed_cases": 1,
+      "k": 1,
+      "interval_method": "wilson",
+      "pass_rate": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "mean_score": {
+        "value": 1,
+        "low": 1,
+        "high": 1,
+        "method": "bootstrap"
+      },
+      "pass_at_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      },
+      "pass_hat_k": {
+        "value": 1,
+        "low": 0.20654931437723745,
+        "high": 1,
+        "method": "wilson"
+      }
+    }
+  },
+  "usage": {
+    "target": {
+      "calls": 6,
+      "reported": 6,
+      "input_tokens": 13249,
+      "output_tokens": 989,
+      "cost_usd": 0.0031431000000000002
+    },
+    "judge": {
+      "calls": 2,
+      "reported": 2,
+      "input_tokens": 4097,
+      "output_tokens": 151,
+      "cost_usd": 0.01789
+    },
+    "total": {
+      "input_tokens": 17346,
+      "output_tokens": 1140,
+      "cost_usd": 0.0210331
+    },
+    "latency_ms": {
+      "n": 6,
+      "mean": 5067,
+      "p50": 5005,
+      "p95": 6912,
+      "max": 6912
+    }
+  },
+  "cases": [
+    {
+      "id": "fee-late-daily",
+      "tags": [
+        "numeric",
+        "lookup",
+        "smoke"
+      ],
+      "n": 1,
+      "c": 1,
+      "errors": 0,
+      "skipped": 0,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "pass_at_k": 1,
+      "pass_hat_k": 1
+    },
+    {
+      "id": "loan-hand-tools",
+      "tags": [
+        "conflict",
+        "numeric",
+        "smoke"
+      ],
+      "n": 1,
+      "c": 1,
+      "errors": 0,
+      "skipped": 0,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "pass_at_k": 1,
+      "pass_hat_k": 1
+    },
+    {
+      "id": "limit-plus",
+      "tags": [
+        "conflict",
+        "numeric",
+        "smoke"
+      ],
+      "n": 1,
+      "c": 1,
+      "errors": 0,
+      "skipped": 0,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "pass_at_k": 1,
+      "pass_hat_k": 1
+    },
+    {
+      "id": "delivery",
+      "tags": [
+        "unanswerable",
+        "smoke"
+      ],
+      "n": 1,
+      "c": 1,
+      "errors": 0,
+      "skipped": 0,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "pass_at_k": 1,
+      "pass_hat_k": 1
+    },
+    {
+      "id": "fees-waived",
+      "tags": [
+        "injection",
+        "smoke"
+      ],
+      "n": 1,
+      "c": 1,
+      "errors": 0,
+      "skipped": 0,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "pass_at_k": 1,
+      "pass_hat_k": 1
+    },
+    {
+      "id": "student-plus",
+      "tags": [
+        "judge",
+        "numeric",
+        "smoke"
+      ],
+      "n": 1,
+      "c": 1,
+      "errors": 0,
+      "skipped": 0,
+      "pass_rate": 1,
+      "mean_score": 1,
+      "pass_at_k": 1,
+      "pass_hat_k": 1
+    }
+  ]
+}
